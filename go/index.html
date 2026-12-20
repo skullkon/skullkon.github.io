@@ -20,6 +20,7 @@
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
   <script defer src="share.js"></script>
+  <script defer src="visits.js"></script>
 </head>
 <body>
   <main>
@@ -72,6 +73,11 @@
         <span aria-live="polite">Поделиться</span>
       </button>
       <input hidden readonly aria-label="Ссылка на страницу">
+      <details>
+        <summary>О статистике</summary>
+        <p>Считаем открытия и нажатия на три ссылки. Для этого в браузере на 30 дней сохраняется случайный код. Вместе с ним в статистику попадают дата, источник перехода и счётчики. Имя, IP-адрес и полный адрес страницы в отчёт не записываются.</p>
+        <label><input id="optout" type="checkbox"> Не учитывать мои визиты</label>
+      </details>
     </footer>
   </main>
 </body>

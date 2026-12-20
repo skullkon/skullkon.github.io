@@ -30,3 +30,9 @@ a:active{transform:translate(3px,4px);box-shadow:1px 1px var(--ink)}
 @media(max-height:700px){header{width:min(100%,max(212px,36svh))}a{padding-block:11px}nav{gap:13px}body{padding-block:22px 10px}}
 @media(max-width:370px){a{gap:12px;padding-inline:12px}body{padding-inline:15px}}
 @media(prefers-reduced-motion:reduce){a{transition:none}}
+details{font-size:.875rem;line-height:1.55;margin:.2rem auto 0;max-width:26rem}
+summary{cursor:pointer;list-style:none;font-weight:550;text-decoration:underline;text-underline-offset:3px}
+summary::-webkit-details-marker{display:none}
+details p{text-align:left}
+details input{width:1rem;height:1rem;vertical-align:middle}
+details label{display:block;cursor:pointer}

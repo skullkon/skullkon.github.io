@@ -1,7 +1,7 @@
 const button = document.querySelector('button');
 const label = button.querySelector('span');
 const field = document.querySelector('input');
-const url = location.protocol === 'file:' ? 'https://skullkon.github.io/go/' : location.origin + location.pathname;
+const url = "https://skullkon.github.io/go/?s=share";
 let timer;
 button.hidden = false;
 button.addEventListener('click', async () => {
